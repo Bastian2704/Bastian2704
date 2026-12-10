@@ -40,3 +40,8 @@ I spent ~10 months building a **React Native** app from scratch (now live on And
 
 ---
 
+### Contact
+**Email:** sebastian.abad.con@gmail.com
+
+[LinkedIn](https://www.linkedin.com/in/sebastian-abad-dev/)
+
